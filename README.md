@@ -47,7 +47,7 @@ The verified profile links are connected in the contact section:
 
 - GitHub: https://github.com/eman449
 - LinkedIn: https://www.linkedin.com/in/eman-tahir-99493537b/
-- Email: not provided; no email link is displayed.
+- Email: btweman9@gmail.com (clickable email link).
 
 Do not add credentials, private keys, or personal information that should not be public.
 
