@@ -43,11 +43,13 @@ The site is static and works without a backend.
 
 ## Personal links configuration
 
-The email, GitHub, and LinkedIn details are intentionally shown as not configured. Add only verified profile URLs and an actual email address when they are available.
+The verified profile links are connected in the contact section:
 
-- Replace the relevant contact-card placeholders in `index.html`.
-- For email, use a real `mailto:you@example.com` link only after confirming the address.
-- Do not add credentials, private keys, or personal information that should not be public.
+- GitHub: https://github.com/eman449
+- LinkedIn: https://www.linkedin.com/in/eman-tahir-99493537b/
+- Email: not provided; no email link is displayed.
+
+Do not add credentials, private keys, or personal information that should not be public.
 
 ## Projects and accuracy
 
